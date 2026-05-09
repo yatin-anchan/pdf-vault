@@ -31,7 +31,15 @@ ctk.set_default_color_theme("blue")
 
 app = ctk.CTk()
 app.title("PDF Vault")
-app.iconbitmap("assets/icon.ico")
+import os
+
+icon_path = os.path.join(
+    os.path.dirname(__file__),
+    "assets",
+    "icon.ico"
+)
+
+app.iconbitmap(icon_path)
 app.minsize(1100, 700)
 app.resizable(True, True)
 try:
